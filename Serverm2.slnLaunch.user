@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "Serverm2\\Serverm2.vcxproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Clientm2\\Clientm2.vcxproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
